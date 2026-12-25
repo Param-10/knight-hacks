@@ -66,7 +66,7 @@ All parallel branches run concurrently using `ThreadPoolExecutor`.
 
 ## Setup
 
-Use Python 3.10 or newer for the cleanest Gemini SDK experience.
+Use Python 3.11 or newer. The Python 3.9 that ships with macOS is too old, so check with `python3 --version` first.
 
 Create and activate a virtual environment:
 
